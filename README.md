@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA043,100:1A7F37&height=200&section=header&text=Abhishek%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=IAM%20%2F%20Cloud%20%2F%20Platform%20Engineer&descAlignY=55&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:4d4d4d&height=200&section=header&text=Abhishek%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=IAM%20%2F%20Cloud%20%2F%20Platform%20Engineer&descAlignY=55&descSize=18&animation=fadeIn" width="100%" />
 
-<img src="https://komarev.com/ghpvc/?username=Abhishek-dev18&label=Profile%20Views&color=2EA043&style=flat" alt="profile views" />
-<a href="https://linkedin.com/in/abhis-kumar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=Abhishek-dev18&label=Profile%20Views&color=808080&style=flat" alt="profile views" />
+<a href="https://linkedin.com/in/abhis-kumar"><img src="https://img.shields.io/badge/LinkedIn-333333?style=flat&logo=linkedin&logoColor=white" /></a>
 
 </div>
 
@@ -95,12 +95,12 @@ AI-driven mock interview platform for practicing technical/behavioral interview 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhishek-dev18&show_icons=true&theme=github_dark&hide_border=true&count_private=true&cache_seconds=1800" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-dev18&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhishek-dev18&show_icons=true&theme=github_dark&hide_border=true&count_private=true&cache_seconds=1800&icon_color=999999&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-dev18&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Abhishek-dev18&theme=github-dark-blue&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Abhishek-dev18&hide_border=true&background=0D1117&stroke=333333&ring=999999&fire=cccccc&currStreakLabel=ffffff&sideLabels=999999&currStreakNum=ffffff&sideNums=cccccc&dates=777777" />
 
 </div>
 
