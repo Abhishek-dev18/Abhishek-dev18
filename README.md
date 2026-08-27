@@ -1,11 +1,6 @@
 <div align="center">
 
-<!-- Typing animation header -->
-<a href="https://github.com/Abhishek-dev18">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Abhishek;IAM+%2F+Cloud+%2F+Platform+Engineer;Building+Identity+%26+Security+Tools;Open+Source+%7C+DevOps+%7C+Applied+AI" alt="Typing SVG" />
-</a>
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA043,100:1A7F37&height=200&section=header&text=Abhishek%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=IAM%20%2F%20Cloud%20%2F%20Platform%20Engineer&descAlignY=55&descSize=18&animation=fadeIn" width="100%" />
 
 <img src="https://komarev.com/ghpvc/?username=Abhishek-dev18&label=Profile%20Views&color=2EA043&style=flat" alt="profile views" />
 <a href="https://linkedin.com/in/abhis-kumar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
@@ -100,12 +95,12 @@ AI-driven mock interview platform for practicing technical/behavioral interview 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhishek-dev18&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-dev18&layout=compact&theme=github_dark&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhishek-dev18&show_icons=true&theme=github_dark&hide_border=true&count_private=true&cache_seconds=1800" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-dev18&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhishek-dev18&theme=github-dark-blue&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Abhishek-dev18&theme=github-dark-blue&hide_border=true" />
 
 </div>
 
