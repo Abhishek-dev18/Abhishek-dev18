@@ -91,20 +91,6 @@ AI-driven mock interview platform for practicing technical/behavioral interview 
 
 ---
 
-### 📈 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhishek-dev18&show_icons=true&theme=github_dark&hide_border=true&count_private=true&cache_seconds=1800&icon_color=999999&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-dev18&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Abhishek-dev18&hide_border=true&background=0D1117&stroke=333333&ring=999999&fire=cccccc&currStreakLabel=ffffff&sideLabels=999999&currStreakNum=ffffff&sideNums=cccccc&dates=777777" />
-
-</div>
-
----
 
 ### 📫 Connect with Me
 
